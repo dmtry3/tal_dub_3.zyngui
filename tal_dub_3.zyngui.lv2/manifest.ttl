@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<urn:juce:TalDub3> ui:ui <http://zynthian.org/plugins/zyngui/user/tal_dub_3#tal_dub_3> .
+
+<http://zynthian.org/plugins/zyngui/user/tal_dub_3#tal_dub_3>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_tal_dub_3.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_tal_dub_3.html> .
